@@ -5,3 +5,6 @@ tushare>=1.4.0
 pandas>=2.0.0
 numpy>=1.24.0
 requests>=2.31.0
+# 修复 2026-12-07：tushare 1.4.29 的 trader 模块 import six 但未声明该依赖，
+# 过去靠 python-dateutil 传递安装；dateutil 4.0.0 起移除 six ⇒ 云端 import 链断裂
+six>=1.16.0
